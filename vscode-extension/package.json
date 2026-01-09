@@ -1,0 +1,18 @@
+{
+  "name": "gpt-mcp-bridge",
+  "displayName": "GPT MCP Bridge",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "gpt-mcp.chat",
+        "title": "Chat with GPT"
+      }
+    ]
+  }
+}

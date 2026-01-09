@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vscode-mcp": {
+      "command": "python",
+      "args": ["c:\\Users\\DEV\\UE5\\mcp\\server.py"]
+    }
+  }
+}
